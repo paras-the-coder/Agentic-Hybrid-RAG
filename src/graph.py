@@ -54,7 +54,7 @@ class GraphState(TypedDict):
 
 # 3. Setup Groq LLM, Retriever, and Tools
 
-llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0, timeout=60)
+llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0, timeout=60)
 
 # --- Setup Custom JSON Parsers ---
 class GradeDocuments(BaseModel):

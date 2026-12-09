@@ -24,7 +24,7 @@ load_dotenv()
 
 GOLD_PATH = os.path.join(_PROJECT_ROOT, "data", "eval", "qa_gold.jsonl")
 EVAL_DIR = os.path.join(_PROJECT_ROOT, "evaluation")
-DEFAULT_MODEL = "llama-3.1-8b-instant"
+DEFAULT_MODEL = "openai/gpt-oss-120b"
 DEFAULT_SAMPLE = 5
 
 

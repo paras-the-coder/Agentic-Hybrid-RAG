@@ -71,7 +71,7 @@ def run_basic_rag(question: str) -> Dict[str, Any]:
     import src.graph
     from langchain_groq import ChatGroq
     # Override LLM model to avoid TPD limits on llama-3.3-70b-versatile
-    src.graph.llm = ChatGroq(model="llama-3.1-8b-instant", temperature=0, timeout=60)
+    src.graph.llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0, timeout=60)
     
     from src.graph import retrieve, generate
     
@@ -101,7 +101,7 @@ def run_agentic_rag(question: str) -> Dict[str, Any]:
     import src.graph
     from langchain_groq import ChatGroq
     # Override LLM model to avoid TPD limits on llama-3.3-70b-versatile
-    src.graph.llm = ChatGroq(model="llama-3.1-8b-instant", temperature=0, timeout=60)
+    src.graph.llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0, timeout=60)
     
     import uuid
     from src.graph import app
@@ -154,7 +154,7 @@ def check_hallucination(retrieved_chunks: str, answer: str) -> str:
         "UNSUPPORTED"
     )
     
-    llm = ChatGroq(model="llama-3.1-8b-instant", temperature=0, timeout=60)
+    llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0, timeout=60)
     chain = prompt | llm
     
     try:
